@@ -1,0 +1,39 @@
+{
+  "cloud": {
+    "blocking_only": {
+      "committed_cents": 610000,
+      "needs_met": 1,
+      "unresolved_needs": 1
+    },
+    "recovery": {
+      "committed_cents": 960000,
+      "needs_met": 2,
+      "unresolved_needs": 0
+    }
+  },
+  "cparts": {
+    "blocking_only": {
+      "committed_cents": 480000,
+      "needs_met": 1,
+      "unresolved_needs": 1
+    },
+    "recovery": {
+      "committed_cents": 570000,
+      "needs_met": 2,
+      "unresolved_needs": 0
+    }
+  },
+  "current_main_regressions": {
+    "same_request_new_offer_reserves_nothing": true,
+    "under_reserved_gateway_attempt_denied": true
+  },
+  "mathematical_reference": {
+    "advantage_over_equally_capable_reference": false,
+    "invalid_cohort_both_reject": 2,
+    "seeded_feasible_random_exact_matches": 140,
+    "supported_cohort_exact_matches": 10
+  },
+  "real_vendor_performance_or_integration_costs": "UNKNOWN",
+  "scope": "synthetic local fixtures; no deployed vendors compared",
+  "strong_OPA_SQL_ERP_gateway_end_to_end": "NOT IMPLEMENTED OR BENCHMARKED"
+}

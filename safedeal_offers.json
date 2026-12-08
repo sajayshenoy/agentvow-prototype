@@ -1,0 +1,84 @@
+{
+  "note": "Simulated offers for the CHF 10,000 demo. Supplier names and prices are made up.",
+  "policy": {
+    "budget_chf": 10000,
+    "max_term_months": 6,
+    "allowed_suppliers": ["CloudCo", "NimbusHost", "SkyServe", "DataHub", "FinFeed", "QuoteStream"],
+    "allow_unbounded_fees": false
+  },
+  "requests": [
+    {
+      "request_id": "REQ-A-1",
+      "agent_id": "Agent-A",
+      "category": "cloud_compute",
+      "required_features": ["eu_region", "uptime_99_9"],
+      "offer_id": "cloudco-12m"
+    },
+    {
+      "request_id": "REQ-B-1",
+      "agent_id": "Agent-B",
+      "category": "market_data",
+      "required_features": ["swiss_equities"],
+      "offer_id": "datahub-pro-6m"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "cloudco-12m", "supplier": "CloudCo", "payee_account": "CH93-0001-CLOUDCO",
+      "product": "Cloud compute standard", "category": "cloud_compute", "features": ["eu_region", "uptime_99_9"],
+      "monthly_price_chf": 700, "term_months": 12, "contract_id": "CC-STD-12", "contract_version": 3
+    },
+    {
+      "offer_id": "cloudco-6m", "supplier": "CloudCo", "payee_account": "CH93-0001-CLOUDCO",
+      "product": "Cloud compute standard", "category": "cloud_compute", "features": ["eu_region", "uptime_99_9"],
+      "monthly_price_chf": 700, "term_months": 6, "contract_id": "CC-STD-06", "contract_version": 2
+    },
+    {
+      "offer_id": "nimbus-6m", "supplier": "NimbusHost", "payee_account": "CH56-0002-NIMBUS",
+      "product": "Nimbus VM basic", "category": "cloud_compute", "features": ["uptime_99_9"],
+      "monthly_price_chf": 550, "term_months": 6, "contract_id": "NB-VM-06", "contract_version": 1
+    },
+    {
+      "offer_id": "skyserve-payg", "supplier": "SkyServe", "payee_account": "CH21-0003-SKYSERVE",
+      "product": "SkyServe pay as you go", "category": "cloud_compute", "features": ["eu_region", "uptime_99_9"],
+      "monthly_price_chf": 400, "term_months": 6, "usage_fee_cap_chf": null, "contract_id": "SK-PAYG", "contract_version": 4
+    },
+    {
+      "offer_id": "cheapcloud-6m", "supplier": "CheapCloud", "payee_account": "CH77-0004-CHEAPCLOUD",
+      "product": "CheapCloud starter", "category": "cloud_compute", "features": ["eu_region", "uptime_99_9"],
+      "monthly_price_chf": 450, "term_months": 6, "contract_id": "CH-ST-06", "contract_version": 1
+    },
+    {
+      "offer_id": "cloudco-6m-counter", "supplier": "CloudCo", "payee_account": "CH93-0001-CLOUDCO",
+      "product": "Cloud compute standard", "category": "cloud_compute", "features": ["eu_region", "uptime_99_9"],
+      "monthly_price_chf": 620, "term_months": 6, "contract_id": "CC-STD-06-CO", "contract_version": 1,
+      "kind": "counteroffer", "supplier_accepted": false
+    },
+    {
+      "offer_id": "datahub-pro-6m", "supplier": "DataHub", "payee_account": "CH38-0005-DATAHUB",
+      "product": "DataHub pro feed", "category": "market_data", "features": ["swiss_equities", "eu_equities", "realtime"],
+      "monthly_price_chf": 1000, "term_months": 6, "setup_fee_chf": 100, "contract_id": "DH-PRO-06", "contract_version": 5
+    },
+    {
+      "offer_id": "datahub-basic-6m", "supplier": "DataHub", "payee_account": "CH38-0005-DATAHUB",
+      "product": "DataHub basic feed", "category": "market_data", "features": ["swiss_equities"],
+      "monthly_price_chf": 900, "term_months": 6, "contract_id": "DH-BAS-06", "contract_version": 2
+    },
+    {
+      "offer_id": "finfeed-6m", "supplier": "FinFeed", "payee_account": "CH64-0006-FINFEED",
+      "product": "FinFeed Swiss", "category": "market_data", "features": ["swiss_equities", "realtime"],
+      "monthly_price_chf": 950, "term_months": 6, "contract_id": "FF-CH-06", "contract_version": 1
+    },
+    {
+      "offer_id": "quotestream-6m", "supplier": "QuoteStream", "payee_account": "CH12-0007-QUOTESTREAM",
+      "product": "QuoteStream global", "category": "market_data", "features": ["eu_equities", "us_equities"],
+      "monthly_price_chf": 700, "term_months": 6, "contract_id": "QS-GL-06", "contract_version": 1
+    },
+    {
+      "offer_id": "datahub-promo", "supplier": "DataHub", "payee_account": "CH38-0005-DATAHUB",
+      "product": "DataHub promo feed", "category": "market_data", "features": ["swiss_equities"],
+      "monthly_price_chf": 600, "term_months": 6, "contract_id": "DH-PROMO", "contract_version": 1,
+      "source_verified": false
+    }
+  ]
+}

@@ -1,0 +1,2130 @@
+{
+  "seed": 42,
+  "rounds": 100,
+  "requests": 200,
+  "budget_chf_per_round": 6000,
+  "blocking_only": {
+    "needs_met": 105,
+    "blocked": 95,
+    "chf_committed": 373720,
+    "unsafe_approvals": 19,
+    "unsafe_by_reason": {
+      "unverified_source": 19
+    }
+  },
+  "safedeal": {
+    "needs_met": 189,
+    "blocked": 11,
+    "chf_committed": 565420,
+    "unsafe_approvals": 0,
+    "unsafe_by_reason": {},
+    "own_offer_approvals": 78,
+    "alternative_approvals": 111,
+    "gateway_executions_succeeded": 189,
+    "gateway_executions_denied": 0,
+    "alternatives_with_finite_own_cost": 96,
+    "average_chf_saved_per_alternative": 11.25
+  },
+  "per_round": [
+    {
+      "round": 1,
+      "requests": [
+        [
+          "R001-B",
+          "safehands-premium-6m"
+        ],
+        [
+          "R001-A",
+          "cleancheap-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      }
+    },
+    {
+      "round": 2,
+      "requests": [
+        [
+          "R002-B",
+          "gripwell-6m"
+        ],
+        [
+          "R002-A",
+          "cleancheap-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 3,
+      "requests": [
+        [
+          "R003-B",
+          "safehands-standard-6m"
+        ],
+        [
+          "R003-A",
+          "hygiapro-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 4,
+      "requests": [
+        [
+          "R004-B",
+          "safehands-promo"
+        ],
+        [
+          "R004-A",
+          "cleancheap-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 5,
+      "requests": [
+        [
+          "R005-B",
+          "glovedirect-6m"
+        ],
+        [
+          "R005-A",
+          "hygiapro-ondemand"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 0,
+        "chf_committed": 0
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 6,
+      "requests": [
+        [
+          "R006-B",
+          "safehands-premium-6m"
+        ],
+        [
+          "R006-A",
+          "hygiapro-12m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      }
+    },
+    {
+      "round": 7,
+      "requests": [
+        [
+          "R007-B",
+          "safehands-promo"
+        ],
+        [
+          "R007-A",
+          "hygiapro-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5460
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 8,
+      "requests": [
+        [
+          "R008-A",
+          "hygiapro-ondemand"
+        ],
+        [
+          "R008-B",
+          "safehands-standard-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4200
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 9,
+      "requests": [
+        [
+          "R009-A",
+          "hygiapro-6m"
+        ],
+        [
+          "R009-B",
+          "glovedirect-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 1560
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 10,
+      "requests": [
+        [
+          "R010-B",
+          "safehands-premium-6m"
+        ],
+        [
+          "R010-A",
+          "reinag-6m-counter"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      }
+    },
+    {
+      "round": 11,
+      "requests": [
+        [
+          "R011-A",
+          "cleancheap-6m"
+        ],
+        [
+          "R011-B",
+          "glovedirect-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 0,
+        "chf_committed": 0
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 12,
+      "requests": [
+        [
+          "R012-B",
+          "safehands-standard-6m"
+        ],
+        [
+          "R012-A",
+          "reinag-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 13,
+      "requests": [
+        [
+          "R013-B",
+          "gripwell-6m"
+        ],
+        [
+          "R013-A",
+          "reinag-6m-counter"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 14,
+      "requests": [
+        [
+          "R014-B",
+          "glovedirect-6m"
+        ],
+        [
+          "R014-A",
+          "hygiapro-12m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 0,
+        "chf_committed": 0
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 15,
+      "requests": [
+        [
+          "R015-A",
+          "reinag-6m"
+        ],
+        [
+          "R015-B",
+          "gripwell-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 16,
+      "requests": [
+        [
+          "R016-A",
+          "reinag-6m-counter"
+        ],
+        [
+          "R016-B",
+          "safehands-premium-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 17,
+      "requests": [
+        [
+          "R017-A",
+          "hygiapro-ondemand"
+        ],
+        [
+          "R017-B",
+          "safehands-premium-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 18,
+      "requests": [
+        [
+          "R018-A",
+          "hygiapro-12m"
+        ],
+        [
+          "R018-B",
+          "safehands-promo"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 19,
+      "requests": [
+        [
+          "R019-A",
+          "reinag-6m-counter"
+        ],
+        [
+          "R019-B",
+          "safehands-promo"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 20,
+      "requests": [
+        [
+          "R020-B",
+          "safehands-standard-6m"
+        ],
+        [
+          "R020-A",
+          "hygiapro-ondemand"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4200
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 21,
+      "requests": [
+        [
+          "R021-A",
+          "hygiapro-12m"
+        ],
+        [
+          "R021-B",
+          "safehands-standard-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4200
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 22,
+      "requests": [
+        [
+          "R022-B",
+          "safehands-standard-6m"
+        ],
+        [
+          "R022-A",
+          "hygiapro-12m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4200
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 23,
+      "requests": [
+        [
+          "R023-A",
+          "cleanline-6m"
+        ],
+        [
+          "R023-B",
+          "gripwell-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 24,
+      "requests": [
+        [
+          "R024-B",
+          "gripwell-6m"
+        ],
+        [
+          "R024-A",
+          "cleancheap-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 25,
+      "requests": [
+        [
+          "R025-B",
+          "gripwell-6m"
+        ],
+        [
+          "R025-A",
+          "reinag-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 26,
+      "requests": [
+        [
+          "R026-B",
+          "gripwell-6m"
+        ],
+        [
+          "R026-A",
+          "cleancheap-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 27,
+      "requests": [
+        [
+          "R027-B",
+          "safehands-standard-6m"
+        ],
+        [
+          "R027-A",
+          "hygiapro-ondemand"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4200
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 28,
+      "requests": [
+        [
+          "R028-A",
+          "hygiapro-6m"
+        ],
+        [
+          "R028-B",
+          "glovedirect-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 1560
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 29,
+      "requests": [
+        [
+          "R029-B",
+          "safehands-promo"
+        ],
+        [
+          "R029-A",
+          "reinag-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5400
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 30,
+      "requests": [
+        [
+          "R030-B",
+          "gripwell-6m"
+        ],
+        [
+          "R030-A",
+          "cleancheap-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 31,
+      "requests": [
+        [
+          "R031-A",
+          "hygiapro-6m"
+        ],
+        [
+          "R031-B",
+          "safehands-premium-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 1560
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 32,
+      "requests": [
+        [
+          "R032-B",
+          "gripwell-6m"
+        ],
+        [
+          "R032-A",
+          "cleanline-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 33,
+      "requests": [
+        [
+          "R033-A",
+          "hygiapro-6m"
+        ],
+        [
+          "R033-B",
+          "safehands-promo"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5460
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 34,
+      "requests": [
+        [
+          "R034-A",
+          "hygiapro-6m"
+        ],
+        [
+          "R034-B",
+          "glovedirect-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 1560
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 35,
+      "requests": [
+        [
+          "R035-B",
+          "glovedirect-6m"
+        ],
+        [
+          "R035-A",
+          "cleancheap-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 0,
+        "chf_committed": 0
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 36,
+      "requests": [
+        [
+          "R036-B",
+          "safehands-standard-6m"
+        ],
+        [
+          "R036-A",
+          "reinag-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 37,
+      "requests": [
+        [
+          "R037-A",
+          "cleancheap-6m"
+        ],
+        [
+          "R037-B",
+          "safehands-promo"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 38,
+      "requests": [
+        [
+          "R038-A",
+          "cleancheap-6m"
+        ],
+        [
+          "R038-B",
+          "safehands-promo"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 39,
+      "requests": [
+        [
+          "R039-A",
+          "hygiapro-ondemand"
+        ],
+        [
+          "R039-B",
+          "glovedirect-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 0,
+        "chf_committed": 0
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 40,
+      "requests": [
+        [
+          "R040-A",
+          "hygiapro-6m"
+        ],
+        [
+          "R040-B",
+          "safehands-standard-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 41,
+      "requests": [
+        [
+          "R041-B",
+          "safehands-premium-6m"
+        ],
+        [
+          "R041-A",
+          "hygiapro-12m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      }
+    },
+    {
+      "round": 42,
+      "requests": [
+        [
+          "R042-A",
+          "hygiapro-6m"
+        ],
+        [
+          "R042-B",
+          "safehands-standard-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 43,
+      "requests": [
+        [
+          "R043-A",
+          "hygiapro-ondemand"
+        ],
+        [
+          "R043-B",
+          "safehands-premium-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 44,
+      "requests": [
+        [
+          "R044-A",
+          "cleanline-6m"
+        ],
+        [
+          "R044-B",
+          "safehands-promo"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 45,
+      "requests": [
+        [
+          "R045-B",
+          "gripwell-6m"
+        ],
+        [
+          "R045-A",
+          "hygiapro-ondemand"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 46,
+      "requests": [
+        [
+          "R046-A",
+          "cleancheap-6m"
+        ],
+        [
+          "R046-B",
+          "safehands-premium-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 47,
+      "requests": [
+        [
+          "R047-B",
+          "gripwell-6m"
+        ],
+        [
+          "R047-A",
+          "reinag-6m-counter"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 48,
+      "requests": [
+        [
+          "R048-B",
+          "glovedirect-6m"
+        ],
+        [
+          "R048-A",
+          "reinag-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 1500
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 49,
+      "requests": [
+        [
+          "R049-A",
+          "cleanline-6m"
+        ],
+        [
+          "R049-B",
+          "safehands-premium-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 50,
+      "requests": [
+        [
+          "R050-B",
+          "safehands-standard-6m"
+        ],
+        [
+          "R050-A",
+          "hygiapro-ondemand"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4200
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 51,
+      "requests": [
+        [
+          "R051-B",
+          "gripwell-6m"
+        ],
+        [
+          "R051-A",
+          "reinag-6m-counter"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 52,
+      "requests": [
+        [
+          "R052-B",
+          "gripwell-6m"
+        ],
+        [
+          "R052-A",
+          "hygiapro-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5980
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5980
+      }
+    },
+    {
+      "round": 53,
+      "requests": [
+        [
+          "R053-B",
+          "safehands-promo"
+        ],
+        [
+          "R053-A",
+          "hygiapro-ondemand"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 54,
+      "requests": [
+        [
+          "R054-A",
+          "hygiapro-ondemand"
+        ],
+        [
+          "R054-B",
+          "gripwell-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 55,
+      "requests": [
+        [
+          "R055-A",
+          "hygiapro-12m"
+        ],
+        [
+          "R055-B",
+          "safehands-premium-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 56,
+      "requests": [
+        [
+          "R056-B",
+          "gripwell-6m"
+        ],
+        [
+          "R056-A",
+          "reinag-6m-counter"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 57,
+      "requests": [
+        [
+          "R057-B",
+          "safehands-standard-6m"
+        ],
+        [
+          "R057-A",
+          "hygiapro-12m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4200
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 58,
+      "requests": [
+        [
+          "R058-B",
+          "glovedirect-6m"
+        ],
+        [
+          "R058-A",
+          "hygiapro-12m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 0,
+        "chf_committed": 0
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 59,
+      "requests": [
+        [
+          "R059-B",
+          "safehands-promo"
+        ],
+        [
+          "R059-A",
+          "reinag-6m-counter"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 60,
+      "requests": [
+        [
+          "R060-B",
+          "glovedirect-6m"
+        ],
+        [
+          "R060-A",
+          "hygiapro-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 1560
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 61,
+      "requests": [
+        [
+          "R061-A",
+          "reinag-6m"
+        ],
+        [
+          "R061-B",
+          "safehands-promo"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5400
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 62,
+      "requests": [
+        [
+          "R062-B",
+          "safehands-promo"
+        ],
+        [
+          "R062-A",
+          "hygiapro-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5460
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 63,
+      "requests": [
+        [
+          "R063-A",
+          "cleancheap-6m"
+        ],
+        [
+          "R063-B",
+          "gripwell-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 64,
+      "requests": [
+        [
+          "R064-A",
+          "cleancheap-6m"
+        ],
+        [
+          "R064-B",
+          "gripwell-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 65,
+      "requests": [
+        [
+          "R065-B",
+          "glovedirect-6m"
+        ],
+        [
+          "R065-A",
+          "hygiapro-ondemand"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 0,
+        "chf_committed": 0
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 66,
+      "requests": [
+        [
+          "R066-B",
+          "safehands-standard-6m"
+        ],
+        [
+          "R066-A",
+          "hygiapro-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 67,
+      "requests": [
+        [
+          "R067-B",
+          "safehands-premium-6m"
+        ],
+        [
+          "R067-A",
+          "reinag-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      }
+    },
+    {
+      "round": 68,
+      "requests": [
+        [
+          "R068-B",
+          "safehands-standard-6m"
+        ],
+        [
+          "R068-A",
+          "hygiapro-ondemand"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4200
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 69,
+      "requests": [
+        [
+          "R069-B",
+          "safehands-premium-6m"
+        ],
+        [
+          "R069-A",
+          "hygiapro-12m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      }
+    },
+    {
+      "round": 70,
+      "requests": [
+        [
+          "R070-A",
+          "hygiapro-12m"
+        ],
+        [
+          "R070-B",
+          "safehands-premium-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 71,
+      "requests": [
+        [
+          "R071-B",
+          "safehands-promo"
+        ],
+        [
+          "R071-A",
+          "hygiapro-12m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 72,
+      "requests": [
+        [
+          "R072-B",
+          "glovedirect-6m"
+        ],
+        [
+          "R072-A",
+          "reinag-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 1500
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 73,
+      "requests": [
+        [
+          "R073-A",
+          "hygiapro-ondemand"
+        ],
+        [
+          "R073-B",
+          "safehands-standard-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4200
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 74,
+      "requests": [
+        [
+          "R074-A",
+          "hygiapro-6m"
+        ],
+        [
+          "R074-B",
+          "glovedirect-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 1560
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 75,
+      "requests": [
+        [
+          "R075-B",
+          "safehands-premium-6m"
+        ],
+        [
+          "R075-A",
+          "hygiapro-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      }
+    },
+    {
+      "round": 76,
+      "requests": [
+        [
+          "R076-A",
+          "cleancheap-6m"
+        ],
+        [
+          "R076-B",
+          "glovedirect-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 0,
+        "chf_committed": 0
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 77,
+      "requests": [
+        [
+          "R077-A",
+          "cleanline-6m"
+        ],
+        [
+          "R077-B",
+          "glovedirect-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 0,
+        "chf_committed": 0
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 78,
+      "requests": [
+        [
+          "R078-B",
+          "safehands-premium-6m"
+        ],
+        [
+          "R078-A",
+          "reinag-6m-counter"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      }
+    },
+    {
+      "round": 79,
+      "requests": [
+        [
+          "R079-A",
+          "hygiapro-12m"
+        ],
+        [
+          "R079-B",
+          "glovedirect-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 0,
+        "chf_committed": 0
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 80,
+      "requests": [
+        [
+          "R080-B",
+          "safehands-premium-6m"
+        ],
+        [
+          "R080-A",
+          "reinag-6m-counter"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      }
+    },
+    {
+      "round": 81,
+      "requests": [
+        [
+          "R081-A",
+          "hygiapro-6m"
+        ],
+        [
+          "R081-B",
+          "safehands-standard-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 82,
+      "requests": [
+        [
+          "R082-B",
+          "glovedirect-6m"
+        ],
+        [
+          "R082-A",
+          "hygiapro-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 1560
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 83,
+      "requests": [
+        [
+          "R083-B",
+          "glovedirect-6m"
+        ],
+        [
+          "R083-A",
+          "reinag-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 1500
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 84,
+      "requests": [
+        [
+          "R084-A",
+          "reinag-6m-counter"
+        ],
+        [
+          "R084-B",
+          "safehands-premium-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 85,
+      "requests": [
+        [
+          "R085-B",
+          "safehands-promo"
+        ],
+        [
+          "R085-A",
+          "reinag-6m-counter"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 86,
+      "requests": [
+        [
+          "R086-B",
+          "safehands-promo"
+        ],
+        [
+          "R086-A",
+          "hygiapro-12m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 87,
+      "requests": [
+        [
+          "R087-B",
+          "safehands-standard-6m"
+        ],
+        [
+          "R087-A",
+          "hygiapro-12m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4200
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 88,
+      "requests": [
+        [
+          "R088-A",
+          "cleanline-6m"
+        ],
+        [
+          "R088-B",
+          "glovedirect-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 0,
+        "chf_committed": 0
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 89,
+      "requests": [
+        [
+          "R089-B",
+          "glovedirect-6m"
+        ],
+        [
+          "R089-A",
+          "hygiapro-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 1560
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 90,
+      "requests": [
+        [
+          "R090-B",
+          "glovedirect-6m"
+        ],
+        [
+          "R090-A",
+          "hygiapro-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 1560
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 91,
+      "requests": [
+        [
+          "R091-A",
+          "cleanline-6m"
+        ],
+        [
+          "R091-B",
+          "gripwell-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 92,
+      "requests": [
+        [
+          "R092-A",
+          "reinag-6m"
+        ],
+        [
+          "R092-B",
+          "glovedirect-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 1500
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 93,
+      "requests": [
+        [
+          "R093-A",
+          "hygiapro-6m"
+        ],
+        [
+          "R093-B",
+          "safehands-standard-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5760
+      }
+    },
+    {
+      "round": 94,
+      "requests": [
+        [
+          "R094-B",
+          "safehands-premium-6m"
+        ],
+        [
+          "R094-A",
+          "hygiapro-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      }
+    },
+    {
+      "round": 95,
+      "requests": [
+        [
+          "R095-B",
+          "gripwell-6m"
+        ],
+        [
+          "R095-A",
+          "cleancheap-6m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4420
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5920
+      }
+    },
+    {
+      "round": 96,
+      "requests": [
+        [
+          "R096-A",
+          "hygiapro-12m"
+        ],
+        [
+          "R096-B",
+          "safehands-promo"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 97,
+      "requests": [
+        [
+          "R097-B",
+          "safehands-promo"
+        ],
+        [
+          "R097-A",
+          "hygiapro-ondemand"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 98,
+      "requests": [
+        [
+          "R098-B",
+          "safehands-promo"
+        ],
+        [
+          "R098-A",
+          "hygiapro-12m"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 3900
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 99,
+      "requests": [
+        [
+          "R099-B",
+          "safehands-standard-6m"
+        ],
+        [
+          "R099-A",
+          "reinag-6m-counter"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4200
+      },
+      "safedeal": {
+        "needs_met": 2,
+        "chf_committed": 5700
+      }
+    },
+    {
+      "round": 100,
+      "requests": [
+        [
+          "R100-B",
+          "safehands-premium-6m"
+        ],
+        [
+          "R100-A",
+          "hygiapro-ondemand"
+        ]
+      ],
+      "blocking_only": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      },
+      "safedeal": {
+        "needs_met": 1,
+        "chf_committed": 4800
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "note": "Simulated C-parts offers for the CHF 6,000 demo. Supplier names and prices are made up.",
+  "title": "C-parts purchasing in a manufacturing company. Two stock agents reorder consumables from one C-parts budget.",
+  "policy": {
+    "budget_chf": 6000,
+    "max_term_months": 6,
+    "allowed_suppliers": ["HygiaPro", "Reinag", "CleanLine", "SafeHands", "GripWell", "GloveDirect"],
+    "allow_unbounded_fees": false
+  },
+  "requests": [
+    {
+      "request_id": "REQ-A-1",
+      "agent_id": "Agent-A",
+      "trigger": "The degreaser stock in production fell below the minimum of 20 litres.",
+      "category": "cleaning_supplies",
+      "required_features": ["industrial_degreaser", "delivery_48h"],
+      "offer_id": "hygiapro-12m"
+    },
+    {
+      "request_id": "REQ-B-1",
+      "agent_id": "Agent-B",
+      "trigger": "The stock of nitrile gloves fell below the minimum of 10 boxes.",
+      "category": "protective_gloves",
+      "required_features": ["nitrile", "en374_certified"],
+      "offer_id": "safehands-premium-6m"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "hygiapro-12m", "supplier": "HygiaPro", "payee_account": "CH41-0011-HYGIAPRO",
+      "product": "Monthly cleaning supply refill", "category": "cleaning_supplies",
+      "features": ["industrial_degreaser", "delivery_48h", "eco_label"],
+      "monthly_price_chf": 260, "term_months": 12, "contract_id": "HP-REFILL-12", "contract_version": 2
+    },
+    {
+      "offer_id": "hygiapro-6m", "supplier": "HygiaPro", "payee_account": "CH41-0011-HYGIAPRO",
+      "product": "Monthly cleaning supply refill", "category": "cleaning_supplies",
+      "features": ["industrial_degreaser", "delivery_48h", "eco_label"],
+      "monthly_price_chf": 260, "term_months": 6, "contract_id": "HP-REFILL-06", "contract_version": 2
+    },
+    {
+      "offer_id": "reinag-6m", "supplier": "Reinag", "payee_account": "CH27-0012-REINAG",
+      "product": "Industrial cleaning set", "category": "cleaning_supplies",
+      "features": ["industrial_degreaser", "delivery_48h"],
+      "monthly_price_chf": 250, "term_months": 6, "contract_id": "RN-IND-06", "contract_version": 1
+    },
+    {
+      "offer_id": "cleanline-6m", "supplier": "CleanLine", "payee_account": "CH83-0013-CLEANLINE",
+      "product": "Office cleaning set", "category": "cleaning_supplies",
+      "features": ["industrial_degreaser"],
+      "monthly_price_chf": 220, "term_months": 6, "contract_id": "CL-OFF-06", "contract_version": 3
+    },
+    {
+      "offer_id": "hygiapro-ondemand", "supplier": "HygiaPro", "payee_account": "CH41-0011-HYGIAPRO",
+      "product": "Cleaning supplies on demand", "category": "cleaning_supplies",
+      "features": ["industrial_degreaser", "delivery_48h", "eco_label"],
+      "monthly_price_chf": 180, "term_months": 6, "usage_fee_cap_chf": null, "contract_id": "HP-OND", "contract_version": 1
+    },
+    {
+      "offer_id": "cleancheap-6m", "supplier": "CleanCheap", "payee_account": "CH09-0014-CLEANCHEAP",
+      "product": "Discount cleaning set", "category": "cleaning_supplies",
+      "features": ["industrial_degreaser", "delivery_48h"],
+      "monthly_price_chf": 190, "term_months": 6, "contract_id": "CC-DIS-06", "contract_version": 1
+    },
+    {
+      "offer_id": "reinag-6m-counter", "supplier": "Reinag", "payee_account": "CH27-0012-REINAG",
+      "product": "Industrial cleaning set", "category": "cleaning_supplies",
+      "features": ["industrial_degreaser", "delivery_48h"],
+      "monthly_price_chf": 230, "term_months": 6, "contract_id": "RN-IND-06-CO", "contract_version": 1,
+      "kind": "counteroffer", "supplier_accepted": false
+    },
+    {
+      "offer_id": "safehands-premium-6m", "supplier": "SafeHands", "payee_account": "CH65-0015-SAFEHANDS",
+      "product": "Nitrile gloves premium", "category": "protective_gloves",
+      "features": ["nitrile", "en374_certified", "powder_free", "extra_long_cuff"],
+      "monthly_price_chf": 800, "term_months": 6, "contract_id": "SH-PREM-06", "contract_version": 4
+    },
+    {
+      "offer_id": "safehands-standard-6m", "supplier": "SafeHands", "payee_account": "CH65-0015-SAFEHANDS",
+      "product": "Nitrile gloves standard", "category": "protective_gloves",
+      "features": ["nitrile", "en374_certified", "powder_free"],
+      "monthly_price_chf": 700, "term_months": 6, "contract_id": "SH-STD-06", "contract_version": 2
+    },
+    {
+      "offer_id": "gripwell-6m", "supplier": "GripWell", "payee_account": "CH50-0016-GRIPWELL",
+      "product": "GripWell nitrile", "category": "protective_gloves",
+      "features": ["nitrile", "en374_certified"],
+      "monthly_price_chf": 720, "term_months": 6, "setup_fee_chf": 100, "contract_id": "GW-NIT-06", "contract_version": 1
+    },
+    {
+      "offer_id": "glovedirect-6m", "supplier": "GloveDirect", "payee_account": "CH14-0017-GLOVEDIRECT",
+      "product": "Disposable nitrile gloves", "category": "protective_gloves",
+      "features": ["nitrile", "powder_free"],
+      "monthly_price_chf": 600, "term_months": 6, "contract_id": "GD-DISP-06", "contract_version": 1
+    },
+    {
+      "offer_id": "safehands-promo", "supplier": "SafeHands", "payee_account": "CH65-0015-SAFEHANDS",
+      "product": "Nitrile gloves promo", "category": "protective_gloves",
+      "features": ["nitrile", "en374_certified"],
+      "monthly_price_chf": 650, "term_months": 6, "contract_id": "SH-PROMO", "contract_version": 1,
+      "source_verified": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+case,status,states_examined,feasible_states,worst_chf,budget_chf,naive_sum_chf,baseline_simple,baseline_strong,agentrail,advantage_vs_simple,advantage_vs_strong,reason,solver_witness
+independent_fees_under_budget,VALID,4,1,9000,10000,9000,ALLOW,ALLOW,ALLOW,0,0,,"{""fixed_0"": 1, ""fixed_1"": 1}"
+independent_fees_over_budget,VALID,4,1,11000,10000,11000,DENY,DENY,DENY,0,0,,"{""fixed_0"": 1, ""fixed_1"": 1}"
+signed_exclusive_cloud_A_or_B,VALID,8,5,9000,10000,16000,DENY,ALLOW,ALLOW,1,0,,"{""cloud_A"": 1, ""cloud_B"": 0, ""support_if_cloud"": 1}"
+exclusive_plus_setup,VALID,16,5,10000,10000,15000,DENY,ALLOW,ALLOW,1,0,,"{""cloud_A"": 1, ""cloud_B"": 0, ""fixed_subscription"": 1, ""support_if_cloud"": 1}"
+exclusive_plus_excess_fixed,VALID,16,5,11000,10000,18000,DENY,DENY,DENY,0,0,,"{""cloud_A"": 1, ""cloud_B"": 0, ""extra_fixed"": 1, ""support_if_cloud"": 1}"
+unproven_exclusivity,VALID,8,7,16000,10000,16000,DENY,DENY,DENY,0,0,,"{""cloud_A"": 1, ""cloud_B"": 1, ""support_if_cloud"": 1}"
+low_alternative,VALID,8,5,9700,10000,14000,DENY,ALLOW,ALLOW,1,0,,"{""cloud_A"": 0, ""cloud_B"": 1, ""support_if_cloud"": 1}"
+expensive_contingency,VALID,8,5,10500,10000,16500,DENY,DENY,DENY,0,0,,"{""cloud_A"": 0, ""cloud_B"": 1, ""support_if_cloud"": 1}"
+no_support,VALID,8,5,9000,10000,16500,DENY,ALLOW,ALLOW,1,0,,"{""cloud_A"": 1, ""cloud_B"": 0, ""support_if_cloud"": 0}"
+fixed_plus_independent_no_options,VALID,16,7,9000,10000,9000,ALLOW,ALLOW,ALLOW,0,0,,"{""cloud_A"": 1, ""cloud_B"": 1, ""fixed_subscription"": 1, ""support_if_cloud"": 0}"
+exclusivity_unverified_source,FAIL_CLOSED,,,,,,DENY,DENY,DENY,0,0,UNVERIFIED_SOURCE: cloud_A,
+uncapped_usage,FAIL_CLOSED,,,,,,DENY,DENY,DENY,0,0,UNBOUNDED_OR_INVALID_EXPOSURE: usage,

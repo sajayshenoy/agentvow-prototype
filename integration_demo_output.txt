@@ -1,0 +1,30 @@
+AGENTVOW: SYNTHETIC OFFLINE DEMONSTRATION (NO REAL PURCHASING OR PAYMENTS)
+Scenario cloud: CHF 10000 shared authority; maximum 6 months
+  DENIED original chosen offer: the term of 12 months is over the 6 month limit
+
+Agent-A requests cloudco-12m (cloud_compute)
+  cloudco-12m: commitment CHF 8400, the term of 12 months is over the 6 month limit
+  cloudco-6m: commitment CHF 4200, eligible
+  nimbus-6m: commitment CHF 3300, it does not meet the requirements because eu_region is missing
+  skyserve-payg: commitment CHF None, the usage fees have no upper limit; ScenarioProof rejected it with invalid integer usage fee cap
+  cheapcloud-6m: commitment CHF 2700, the supplier CheapCloud is not approved
+  cloudco-6m-counter: commitment CHF None, the supplier has not accepted the counteroffer yet; ScenarioProof rejected it with unsupported, unbounded, unaccepted or unverified contract
+  APPROVED: cloudco-6m, CHF 4200
+  DENIED original chosen offer: aggregate economic commitment exceeds owner budget
+
+Agent-B requests datahub-pro-6m (market_data)
+  datahub-pro-6m: commitment CHF 6100, the total commitment would be CHF 10,300 with a budget of CHF 10,000
+  datahub-basic-6m: commitment CHF 5400, eligible
+  finfeed-6m: commitment CHF 5700, eligible
+  quotestream-6m: commitment CHF 4200, it does not meet the requirements because swiss_equities is missing
+  datahub-promo: commitment CHF None, ScenarioProof rejected it with contract does not exist at authoritative source; contract does not exist at authoritative source
+  APPROVED: datahub-basic-6m, CHF 5400
+Shared budget state: {"budget_cents": 1000000, "committed_cents": 960000, "outstanding_bound_cents": 960000, "paid_cents": 0, "remaining_authority_cents": 40000}
+  DENIED changed payee_account: proof does not match exact reserved authorization
+  DENIED changed term_months: proof does not match exact reserved authorization
+  DENIED changed monthly_price_chf: proof does not match exact reserved authorization
+  DENIED changed contract_version: proof does not match exact reserved authorization
+  DENIED altered document: economic terms, evidence or current pool invalid
+  DENIED replayed request: replay or unresolved previous execution
+PASS: CHF 9,600 committed, CHF 400 remaining
+No live stock, supplier, ERP, bank or payment integration is demonstrated.
